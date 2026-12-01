@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de Marcelo Chiappe, ingeniero en informática. Proyectos de software embebido en C/C++ e integración de pagos KLAP para Petronet.">
+  <meta name="theme-color" content="#141716">
+  <title>Marcelo Chiappe | Portafolio de ingeniería</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header" id="inicio">
+    <div class="wrap header-inner">
+      <a class="identity" href="#inicio">
+        <span class="monogram" aria-hidden="true">MC</span>
+        <span>Marcelo Chiappe</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Ingeniero en informática</p>
+        <h1 id="hero-title">Software para <em>equipos reales.</em></h1>
+        <p class="intro">Soy Marcelo Chiappe. Desarrollo sistemas embebidos para controlar equipos en terreno e integrar pagos. Estos son dos proyectos que desarrollé para Petronet.</p>
+        <a class="button" href="#proyectos">Explorar proyectos</a>
+        <p class="location">Coquimbo, Chile</p>
+      </div>
+      <a class="hero-photo" href="#totem">
+        <span class="hero-photo-inner">
+          <img src="assets/totem-klap.png" width="570" height="424" alt="">
+        </span>
+        <span class="hero-caption">
+          <span>Tótem de venta autoservicio</span>
+          <span class="caption-context">Petronet / KLAP</span>
+        </span>
+      </a>
+    </section>
+
+    <section class="projects" id="proyectos" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="projects-title">Proyectos</h2>
+          <p>Control de combustible y venta en autoservicio</p>
+        </div>
+
+        <article class="project" id="petronet-nano" aria-labelledby="nano-title">
+          <figure class="project-media">
+            <div class="product-photo nano-photo">
+              <img src="assets/petronet-nano.png" width="372" height="348" loading="lazy" alt="Consola Petronet Nano de acero con pantalla azul y teclado físico">
+            </div>
+            <figcaption><a href="https://petronet.cl/">Imagen de Petronet</a></figcaption>
+          </figure>
+          <div class="project-copy">
+            <p class="eyebrow">Petronet · Medexis</p>
+            <h3 id="nano-title">Consola Petronet Nano</h3>
+            <p>Desarrollé software embebido en C y C++ para una consola que controla el despacho de combustible y deja registro de cada carga.</p>
+            <h4>Mi aporte</h4>
+            <ul class="contributions">
+              <li>Control de surtidores Wayne y bombas mecánicas.</li>
+              <li>Validación de usuarios y vehículos, límites de consumo y autorización de carga.</li>
+              <li>Identificación de vehículos mediante RFID y registro de transacciones en MySQL/MariaDB.</li>
+            </ul>
+            <ul class="technologies" aria-label="Tecnologías de la consola">
+              <li>C / C++</li><li>Raspberry Pi</li><li>ESP32</li><li>RFID</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project project-reverse" id="totem" aria-labelledby="totem-title">
+          <figure class="project-media">
+            <div class="product-photo totem-photo">
+              <img src="assets/totem-klap.png" width="570" height="424" loading="lazy" alt="Tótem de autoservicio con la consola de combustible a la izquierda y el terminal de pago KLAP a la derecha">
+            </div>
+            <figcaption><a href="https://petronet.cl/">Imagen de Petronet</a></figcaption>
+          </figure>
+          <div class="project-copy">
+            <p class="eyebrow">Petronet · Proyecto freelance</p>
+            <h3 id="totem-title">Tótem de autoservicio con KLAP</h3>
+            <p>Integré el terminal de pago KLAP con la consola y los surtidores para que el usuario pueda comprar combustible y cargarlo en autoservicio.</p>
+            <h4>Mi aporte</h4>
+            <ul class="contributions">
+              <li>Integración del flujo de venta con preautorización y captura del pago.</li>
+              <li>Validación de usuarios, autorización del despacho y control de surtidores.</li>
+              <li>Registro y sincronización de transacciones con la plataforma web.</li>
+            </ul>
+            <ul class="technologies" aria-label="Tecnologías del tótem">
+              <li>POS KLAP</li><li>Sistemas embebidos</li><li>Integración web</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacto">
+    <div class="wrap footer-inner">
+      <div>
+        <h2>Contacto</h2>
+        <p>Marcelo Chiappe · Ingeniero en informática</p>
+      </div>
+      <a class="button button-outline" href="mailto:marcelochiappe29@gmail.com">Escríbeme por correo</a>
+    </div>
+  </footer>
+</body>
+</html>
